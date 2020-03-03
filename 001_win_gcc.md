@@ -14,6 +14,21 @@ MinGWの公式サイト：[http://www.mingw.org](http://www.mingw.org) にアク
 * mingw32-base-bin
 * mingw32-gcc-g++-bin
 
-を右クリックしてMark for installationを選択 <br>ツールバーの「Installation」->「Apply Changes」<br>これでインストール作業は終了
+を右クリックしてMark for installationを選択 <br>ツールバーの「Installation」->「Apply Changes」<br>しばらく待つとインストール作業は終了
 
 ## PATHを通す
+#### Windows10
+Windowsボタンを右クリック<br>
+システムをクリック<br>
+システム情報をクリック<br>
+システムの城砦設定をクリック<br>
+環境変数をクリック<br>
+環境変数の「PATH」を選択し編集
+新規にて"C:\MinGW\bin"を追加
+
+## 確認
+コマンドプロンプトを開き，以下を入力
+```
+gcc -v
+```
+バージョン情報が出てくればOK
