@@ -179,3 +179,11 @@ cout << scientific << setw(13) << setprecision(4) << 123.45
 cout << setw(7) << "abcd"
 //␣␣␣abcd   スペースを入れて7文字で出力
 ```
+## ソースファイル４
+２つの行列<br>
+<br>
+<img src="https://raw.github.com/wiki/tomohide-itt/CSEMI/images/eq2.png" width="200px">
+<br>
+と
+の積を計算するプログラムを作成する<br>
+「array4.cpp」という名前で保存
