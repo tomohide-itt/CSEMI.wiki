@@ -14,13 +14,19 @@ int main(){
   std::cout << "input b>";
   std::cin >> b;
 
-  std::cout << "a+b" << a+b << std::endl;
-  std::cout << "a-b" << a-b << std::endl;
-  std::cout << "a*b" << a*b << std::endl;
-  std::cout << "a/b" << a/b << std::endl;
+  std::cout << "a+b=" << a+b << std::endl;
+  std::cout << "a-b=" << a-b << std::endl;
+  std::cout << "a*b=" << a*b << std::endl;
+  std::cout << "a/b=" << a/b << std::endl;
 
   return 0;
 }
+```
+
+## コンパイル
+c++なので，gccではなくg++でコンパイルを行う．<br>
+```
+g++ io.cpp -o io
 ```
 
 ## ソースファイルの解説
@@ -48,6 +54,7 @@ int main(){
   std::cout << "a+b" << a+b << "\n"
 ```
 と書いても同じ．
+
 ### 名前空間
 coutやcinの前についている「std」は「名前空間(name space)」と呼ばれるものである．<br>
 coutやcinは名前空間「std」に記述されている<br>
@@ -64,10 +71,10 @@ int main(){
   cout << "input b>";
   cin >> b;
 
-  cout << "a+b" << a+b << endl;
-  cout << "a-b" << a-b << endl;
-  cout << "a*b" << a*b << endl;
-  cout << "a/b" << a/b << endl;
+  cout << "a+b=" << a+b << endl;
+  cout << "a-b=" << a-b << endl;
+  cout << "a*b=" << a*b << endl;
+  cout << "a/b=" << a/b << endl;
 
   return 0;
 }
