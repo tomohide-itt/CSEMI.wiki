@@ -185,5 +185,56 @@ cout << setw(7) << "abcd"
 <img src="https://raw.github.com/wiki/tomohide-itt/CSEMI/images/eq2.png" width="200px">
 <br>
 と
+<br>
+<img src="https://raw.github.com/wiki/tomohide-itt/CSEMI/images/eq3.png" width="200px">
+<br>
 の積を計算するプログラムを作成する<br>
 「array4.cpp」という名前で保存
+```c++:array4.cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main(){
+  int i,j,k;
+  double sum = 0.0;
+  double A[3][3] = {1.0, 0.2, 0.5,
+                    0.3, 2.0, 0.8,
+                    0.4, 0.9, 1.0};
+  double B[3][3] = { 2.0, -0.3, 0.3,
+                     0.4,  1.0, 0.6,
+                    -0.4,  0.8, 3.0};
+  double C[3][3];
+
+  //calculate [A]*[B]
+  for( i=0; i<3; i++ ){
+    for( j=0; j<3; j++ ){
+      sum = 0.0;
+      for( k=0; k<3; k++ ){
+        sum += A[i][k]*B[k][j];
+      }
+      C[i][j] = sum;
+    }
+  }
+
+  //output [C]
+  cout << "[C] = " << endl;
+  for( i=0; i<3; i++ ){
+    for( j=0; j<3; j++ ){
+      cout << setw(10) << fixed << setprecision(2) << C[i][j];
+    }
+    cout << endl;
+  }
+
+  return 0;
+}
+```
+* コメント文<br>
+//の後<br>
+/* と \*/ で囲まれた部分<br>
+はコメント文として処理され，コンパイル時には無視される．<br>
+* 行列の積を計算する部分<br>
+for文が入れ子になっているので，順番に展開しながら見ていく．<br>
+> i = 0<br>
+>> j = 0<br>
+>>> k = 0<br>
