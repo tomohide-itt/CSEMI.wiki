@@ -75,7 +75,7 @@ double sum( double, double );
 
 int main(){
 
-  cout << "4.2 + 1.5 = " << sum(4,2, 1.5) << endl; //こんな使い方もできる
+  cout << "4.2 + 1.5 = " << sum(4.2, 1.5) << endl; //こんな使い方もできる
   return 0;
 }
 
