@@ -1,6 +1,10 @@
 # カムクレイモデルの応力-ひずみ関係
 ## 弾塑性構成関係式
 構成関係式は以下の通りである．<br>
+ひずみの弾塑性分解：<br>
+<img src="https://raw.github.com/wiki/tomohide-itt/CSEMI/images/eq4.png" height="25px">
+<div style="test-align:right;">(1)</div>
+
 ```c++
 int a[3] = {1, 2, 3};
 ```
